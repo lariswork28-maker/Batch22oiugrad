@@ -1,0 +1,2629 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+>
+
+<title>Batch 22 Graduation Booth</title>
+
+
+<style>
+
+/* =================================================
+   COLORS
+================================================= */
+
+:root{
+
+    --navy:#17324d;
+    --deep:#020b15;
+    --blue:#496d8d;
+    --dusty:#8faabd;
+    --pale:#e9f1f6;
+    --soft:#f5f8fa;
+    --white:#ffffff;
+    --gray:#6f7d88;
+    --border:#d9e3ea;
+
+}
+
+
+/* =================================================
+   RESET
+================================================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+/* =================================================
+   BODY
+================================================= */
+
+body{
+
+    min-height:100vh;
+
+    font-family:
+        "Helvetica Neue",
+        Arial,
+        sans-serif;
+
+    background:
+        linear-gradient(
+            180deg,
+            #f5f8fa,
+            #e7f0f6
+        );
+
+    color:var(--navy);
+
+}
+
+
+/* =================================================
+   FIRST PAGE
+================================================= */
+
+.first-page{
+
+    min-height:100vh;
+
+    display:flex;
+
+    flex-direction:column;
+
+}
+
+
+/* =================================================
+   HEADER
+================================================= */
+
+header{
+
+    text-align:center;
+
+    padding:
+        55px
+        20px
+        30px;
+
+}
+
+
+.header-small{
+
+    font-size:11px;
+
+    letter-spacing:5px;
+
+    color:var(--blue);
+
+    font-weight:600;
+
+    margin-bottom:15px;
+
+}
+
+
+header h1{
+
+    font-family:Georgia,serif;
+
+    font-size:
+        clamp(
+            34px,
+            8vw,
+            64px
+        );
+
+    font-weight:500;
+
+    letter-spacing:2px;
+
+    line-height:1.12;
+
+}
+
+
+.header-line{
+
+    width:55px;
+
+    height:2px;
+
+    background:var(--dusty);
+
+    margin:22px auto;
+
+}
+
+
+header p{
+
+    color:var(--gray);
+
+    font-size:14px;
+
+}
+
+
+/* =================================================
+   JUNIORS MESSAGE
+================================================= */
+
+.juniors-message{
+
+    width:
+        min(
+            620px,
+            88%
+        );
+
+    margin:
+        0 auto 38px;
+
+    text-align:center;
+
+}
+
+
+.juniors-message p{
+
+    color:#687681;
+
+    font-family:Georgia,serif;
+
+    font-size:15px;
+
+    line-height:1.8;
+
+}
+
+
+.juniors-message strong{
+
+    display:inline-block;
+
+    color:var(--navy);
+
+    font-family:
+        "Helvetica Neue",
+        Arial,
+        sans-serif;
+
+    font-size:12px;
+
+    font-weight:700;
+
+    letter-spacing:2px;
+
+    text-transform:uppercase;
+
+    margin-bottom:5px;
+
+}
+
+
+/* =================================================
+   FORM
+================================================= */
+
+.container{
+
+    width:
+        min(
+            1100px,
+            92%
+        );
+
+    margin:auto;
+
+    display:flex;
+
+    justify-content:center;
+
+    padding-bottom:70px;
+
+}
+
+
+.panel{
+
+    width:360px;
+
+    background:
+        rgba(
+            255,
+            255,
+            255,
+            .94
+        );
+
+    border:
+        1px solid
+        var(--border);
+
+    border-radius:22px;
+
+    padding:28px;
+
+    box-shadow:
+        0 20px 50px
+        rgba(
+            23,
+            50,
+            77,
+            .08
+        );
+
+}
+
+
+.panel-title{
+
+    font-family:Georgia,serif;
+
+    font-size:25px;
+
+    margin-bottom:7px;
+
+}
+
+
+.panel-subtitle{
+
+    color:var(--gray);
+
+    font-size:13px;
+
+    margin-bottom:25px;
+
+}
+
+
+/* =================================================
+   INPUTS
+================================================= */
+
+label{
+
+    display:block;
+
+    font-size:11px;
+
+    letter-spacing:1.5px;
+
+    text-transform:uppercase;
+
+    font-weight:600;
+
+    color:var(--blue);
+
+    margin:
+        18px 0 8px;
+
+}
+
+
+input,
+textarea{
+
+    width:100%;
+
+    border:
+        1px solid
+        var(--border);
+
+    background:var(--soft);
+
+    border-radius:11px;
+
+    padding:
+        13px
+        14px;
+
+    font-family:inherit;
+
+    color:var(--navy);
+
+    outline:none;
+
+}
+
+
+input:focus,
+textarea:focus{
+
+    border-color:var(--dusty);
+
+    background:white;
+
+}
+
+
+textarea{
+
+    min-height:100px;
+
+    resize:vertical;
+
+}
+
+
+/* =================================================
+   UPLOAD
+================================================= */
+
+.upload-box{
+
+    display:block;
+
+    border:
+        1.5px dashed
+        var(--dusty);
+
+    background:var(--pale);
+
+    border-radius:13px;
+
+    padding:
+        25px
+        15px;
+
+    text-align:center;
+
+    cursor:pointer;
+
+}
+
+
+.upload-box input{
+
+    display:none;
+
+}
+
+
+.upload-box strong{
+
+    display:block;
+
+    font-size:14px;
+
+    margin-bottom:5px;
+
+}
+
+
+.upload-box span{
+
+    font-size:11px;
+
+    color:var(--gray);
+
+}
+
+
+/* =================================================
+   BUTTON
+================================================= */
+
+button{
+
+    width:100%;
+
+    border:none;
+
+    border-radius:11px;
+
+    padding:15px;
+
+    font-family:inherit;
+
+    font-size:12px;
+
+    letter-spacing:1.5px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    margin-top:18px;
+
+}
+
+
+.generate{
+
+    background:var(--navy);
+
+    color:white;
+
+    transition:
+        transform
+        .2s
+        ease,
+        background
+        .2s
+        ease;
+
+}
+
+
+.generate:hover{
+
+    transform:translateY(-1px);
+
+    background:#0f283e;
+
+}
+
+
+/* =================================================
+   STATUS
+================================================= */
+
+.status{
+
+    text-align:center;
+
+    color:var(--gray);
+
+    font-size:11px;
+
+    margin-top:14px;
+
+}
+
+
+/* =================================================
+   LOADING SCREEN
+================================================= */
+
+.generation-screen{
+
+    position:fixed;
+
+    inset:0;
+
+    z-index:9999;
+
+    background:
+        radial-gradient(
+            circle at 50% 30%,
+            #153b59,
+            #020b15 65%
+        );
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    opacity:0;
+
+    visibility:hidden;
+
+    pointer-events:none;
+
+    transition:
+        opacity
+        .7s
+        ease;
+
+}
+
+
+.generation-screen.active{
+
+    opacity:1;
+
+    visibility:visible;
+
+    pointer-events:auto;
+
+}
+
+
+.generation-inner{
+
+    width:
+        min(
+            620px,
+            86%
+        );
+
+}
+
+
+.generation-small{
+
+    font-size:9px;
+
+    letter-spacing:5px;
+
+    color:
+        rgba(
+            255,
+            255,
+            255,
+            .5
+        );
+
+    margin-bottom:25px;
+
+}
+
+
+.generation-title{
+
+    font-family:Georgia,serif;
+
+    color:white;
+
+    font-size:
+        clamp(
+            32px,
+            7vw,
+            58px
+        );
+
+    font-weight:400;
+
+    margin-bottom:12px;
+
+}
+
+
+.generation-subtitle{
+
+    color:
+        rgba(
+            255,
+            255,
+            255,
+            .6
+        );
+
+    font-size:12px;
+
+    margin-bottom:45px;
+
+}
+
+
+.progress-number{
+
+    font-family:
+        "Courier New",
+        monospace;
+
+    font-size:
+        clamp(
+            65px,
+            14vw,
+            115px
+        );
+
+    color:white;
+
+    font-weight:400;
+
+    line-height:1;
+
+    margin-bottom:28px;
+
+}
+
+
+.progress-bar{
+
+    width:100%;
+
+    height:4px;
+
+    background:
+        rgba(
+            255,
+            255,
+            255,
+            .13
+        );
+
+    overflow:hidden;
+
+}
+
+
+.progress-fill{
+
+    width:0%;
+
+    height:100%;
+
+    background:white;
+
+    box-shadow:
+        0 0 15px
+        rgba(
+            255,
+            255,
+            255,
+            .7
+        );
+
+}
+
+
+.progress-status{
+
+    color:
+        rgba(
+            255,
+            255,
+            255,
+            .5
+        );
+
+    font-family:
+        "Courier New",
+        monospace;
+
+    font-size:9px;
+
+    letter-spacing:3px;
+
+    margin-top:18px;
+
+}
+
+
+/* =================================================
+   CONGRATULATIONS
+================================================= */
+
+.reveal-screen{
+
+    position:fixed;
+
+    inset:0;
+
+    z-index:10000;
+
+    background:
+        linear-gradient(
+            180deg,
+            #f5f8fa,
+            #e9f1f6
+        );
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    opacity:0;
+
+    visibility:hidden;
+
+    pointer-events:none;
+
+    transition:
+        opacity
+        .9s
+        ease;
+
+}
+
+
+.reveal-screen.show{
+
+    opacity:1;
+
+    visibility:visible;
+
+}
+
+
+.reveal-small{
+
+    font-size:10px;
+
+    letter-spacing:5px;
+
+    color:var(--blue);
+
+    margin-bottom:18px;
+
+}
+
+
+.reveal-title{
+
+    font-family:Georgia,serif;
+
+    font-size:
+        clamp(
+            38px,
+            9vw,
+            70px
+        );
+
+    font-weight:500;
+
+    color:var(--navy);
+
+}
+
+
+.reveal-subtitle{
+
+    margin-top:15px;
+
+    color:var(--gray);
+
+    font-family:Georgia,serif;
+
+    font-style:italic;
+
+}
+
+
+/* =================================================
+   FINAL CARD SCREEN
+================================================= */
+
+.final-card-screen{
+
+    position:fixed;
+
+    inset:0;
+
+    z-index:10001;
+
+    background:
+        radial-gradient(
+            circle at top,
+            #eaf3f8,
+            #dbe8f0,
+            #cddde7
+        );
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:20px;
+
+    overflow-y:auto;
+
+    opacity:0;
+
+    visibility:hidden;
+
+    pointer-events:none;
+
+    transition:
+        opacity
+        1s
+        ease;
+
+}
+
+
+.final-card-screen.show{
+
+    opacity:1;
+
+    visibility:visible;
+
+    pointer-events:auto;
+
+}
+
+
+.final-card-inner{
+
+    width:
+        min(
+            700px,
+            94vw
+        );
+
+    margin:auto;
+
+}
+
+
+/* =================================================
+   GRADUATION FRAME
+================================================= */
+
+.graduation-frame{
+
+    position:relative;
+
+    width:100%;
+
+    background:
+        linear-gradient(
+            145deg,
+            #010811,
+            #020b15 45%,
+            #071d30
+        );
+
+    padding:13px;
+
+    box-shadow:
+        0 30px 80px
+        rgba(
+            4,
+            19,
+            33,
+            .45
+        );
+
+    border-radius:5px;
+
+}
+
+
+.graduation-frame::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:9px;
+
+    border:
+        1px solid
+        rgba(
+            255,
+            255,
+            255,
+            .55
+        );
+
+    pointer-events:none;
+
+    z-index:5;
+
+}
+
+
+.graduation-frame::after{
+
+    content:"";
+
+    position:absolute;
+
+    inset:16px;
+
+    border:
+        1px solid
+        rgba(
+            143,
+            170,
+            189,
+            .5
+        );
+
+    pointer-events:none;
+
+    z-index:5;
+
+}
+
+
+.frame-inner{
+
+    position:relative;
+
+    background:#071a2b;
+
+    padding:
+        30px
+        28px
+        25px;
+
+    overflow:hidden;
+
+}
+
+
+/* =================================================
+   CARD HEADER
+================================================= */
+
+.frame-top{
+
+    text-align:center;
+
+}
+
+
+.frame-batch{
+
+    color:white;
+
+    font-size:9px;
+
+    letter-spacing:5px;
+
+    font-weight:700;
+
+}
+
+
+.frame-title{
+
+    color:white;
+
+    font-family:Georgia,serif;
+
+    font-size:
+        clamp(
+            27px,
+            5vw,
+            40px
+        );
+
+    font-weight:500;
+
+    margin-top:6px;
+
+}
+
+
+.frame-subtitle{
+
+    color:
+        rgba(
+            255,
+            255,
+            255,
+            .7
+        );
+
+    font-size:8px;
+
+    letter-spacing:3px;
+
+    margin-top:5px;
+
+}
+
+
+.frame-line{
+
+    width:45px;
+
+    height:1px;
+
+    background:
+        rgba(
+            255,
+            255,
+            255,
+            .65
+        );
+
+    margin:
+        12px
+        auto
+        18px;
+
+}
+
+
+/* =================================================
+   PHOTO
+================================================= */
+
+.photo-frame{
+
+    width:100%;
+
+    background:#010811;
+
+    border:
+        5px solid
+        white;
+
+    padding:5px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+
+#finalPhoto{
+
+    display:block;
+
+    width:100%;
+
+    height:auto;
+
+    object-fit:contain;
+
+}
+
+
+/* =================================================
+   PHOTO CAPTION
+================================================= */
+
+.photo-caption{
+
+    text-align:center;
+
+    padding:
+        18px
+        0
+        8px;
+
+}
+
+
+.photo-caption-small{
+
+    color:
+        rgba(
+            255,
+            255,
+            255,
+            .65
+        );
+
+    font-size:7px;
+
+    letter-spacing:4px;
+
+    font-weight:700;
+
+}
+
+
+.photo-caption-title{
+
+    color:white;
+
+    font-family:Georgia,serif;
+
+    font-size:
+        clamp(
+            24px,
+            5vw,
+            34px
+        );
+
+    margin-top:5px;
+
+    word-break:break-word;
+
+}
+
+
+.photo-caption-line{
+
+    width:35px;
+
+    height:1px;
+
+    background:
+        rgba(
+            255,
+            255,
+            255,
+            .5
+        );
+
+    margin:
+        8px
+        auto;
+
+}
+
+
+.photo-caption-quote{
+
+    color:
+        rgba(
+            255,
+            255,
+            255,
+            .68
+        );
+
+    font-family:Georgia,serif;
+
+    font-size:12px;
+
+    line-height:1.5;
+
+    font-style:italic;
+
+    max-width:90%;
+
+    margin:auto;
+
+}
+
+
+.frame-footer{
+
+    text-align:center;
+
+    color:
+        rgba(
+            255,
+            255,
+            255,
+            .45
+        );
+
+    font-size:6px;
+
+    letter-spacing:2px;
+
+    margin-top:13px;
+
+}
+
+
+/* =================================================
+   DOWNLOAD
+================================================= */
+
+.download-final{
+
+    background:#071a2b;
+
+    color:white;
+
+    margin-top:15px;
+
+}
+
+
+.download-final:hover{
+
+    background:#0c2942;
+
+}
+
+
+/* =================================================
+   MOBILE
+================================================= */
+
+@media(max-width:480px){
+
+    .panel{
+
+        width:100%;
+
+    }
+
+
+    .final-card-inner{
+
+        width:96vw;
+
+    }
+
+
+    .frame-inner{
+
+        padding:
+            22px
+            16px
+            20px;
+
+    }
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<!-- =================================================
+     FIRST PAGE
+================================================= -->
+
+<div class="first-page">
+
+
+<header>
+
+    <div class="header-small">
+        OMDURMAN ISLAMIC UNIVERSITY
+    </div>
+
+
+    <h1>
+
+        BATCH 22
+
+        <br>
+
+        GRADUATION BOOTH
+
+    </h1>
+
+
+    <div class="header-line"></div>
+
+
+    <p>
+        A little something from your juniors.
+    </p>
+
+</header>
+
+
+<!-- =================================================
+     JUNIORS MESSAGE
+================================================= -->
+
+<div class="juniors-message">
+
+    <p>
+
+        <strong>
+            From your juniors
+        </strong>
+
+        <br>
+
+        For inspiring us, guiding us, and making
+        these university years a little more special.
+
+    </p>
+
+</div>
+
+
+<!-- =================================================
+     FORM
+================================================= -->
+
+<main class="container">
+
+
+<section class="panel">
+
+
+    <div class="panel-title">
+        Create Your Portrait
+    </div>
+
+
+    <div class="panel-subtitle">
+        A little graduation keepsake, made especially
+        for Batch 22.
+    </div>
+
+
+    <!-- PHOTO -->
+
+    <label>
+        Your Photo
+    </label>
+
+
+    <label class="upload-box">
+
+        <input
+            type="file"
+            id="imageInput"
+            accept="image/*"
+        >
+
+
+        <strong id="uploadTitle">
+            UPLOAD MY PHOTO
+        </strong>
+
+
+        <span id="uploadSub">
+            Choose your graduation photo
+        </span>
+
+    </label>
+
+
+    <!-- NAME -->
+
+    <label>
+        Write Your Full Name
+    </label>
+
+
+    <input
+        type="text"
+        id="nameInput"
+        placeholder="WRITE YOUR FULL NAME"
+        maxlength="60"
+        style="text-transform:uppercase"
+    >
+
+
+    <!-- QUOTE -->
+
+    <label>
+        Your Quote
+    </label>
+
+
+    <textarea
+        id="quoteInput"
+        maxlength="180"
+        placeholder="Write something that represents your journey..."
+    ></textarea>
+
+
+    <!-- GENERATE -->
+
+    <button
+        class="generate"
+        id="generateBtn"
+    >
+        GENERATE MY PORTRAIT
+    </button>
+
+
+    <div
+        class="status"
+        id="status"
+    >
+        Upload your photo to begin.
+    </div>
+
+
+</section>
+
+
+</main>
+
+
+</div>
+
+
+<!-- =================================================
+     LOADING SCREEN
+================================================= -->
+
+<div
+    class="generation-screen"
+    id="generationScreen"
+>
+
+
+    <div class="generation-inner">
+
+
+        <div class="generation-small">
+            BATCH 22 • GRADUATION BOOTH
+        </div>
+
+
+        <div class="generation-title">
+            Creating Your Portrait
+        </div>
+
+
+        <div class="generation-subtitle">
+            A little something from your juniors.
+        </div>
+
+
+        <div
+            class="progress-number"
+            id="progressNumber"
+        >
+            0%
+        </div>
+
+
+        <div class="progress-bar">
+
+            <div
+                class="progress-fill"
+                id="progressFill"
+            ></div>
+
+        </div>
+
+
+        <div
+            class="progress-status"
+            id="progressStatus"
+        >
+            PREPARING YOUR GRADUATION MOMENT
+        </div>
+
+
+    </div>
+
+
+</div>
+
+
+<!-- =================================================
+     CONGRATULATIONS
+================================================= -->
+
+<div
+    class="reveal-screen"
+    id="revealScreen"
+>
+
+
+    <div>
+
+
+        <div class="reveal-small">
+            BATCH 22
+        </div>
+
+
+        <div class="reveal-title">
+            Congratulations.
+        </div>
+
+
+        <div class="reveal-subtitle">
+            From your juniors, with love.
+        </div>
+
+
+    </div>
+
+
+</div>
+
+
+<!-- =================================================
+     FINAL CARD
+================================================= -->
+
+<div
+    class="final-card-screen"
+    id="finalCardScreen"
+>
+
+
+    <div class="final-card-inner">
+
+
+        <div class="graduation-frame">
+
+
+            <div class="frame-inner">
+
+
+                <!-- CARD HEADER -->
+
+                <div class="frame-top">
+
+
+                    <div class="frame-batch">
+                        BATCH 22
+                    </div>
+
+
+                    <div class="frame-title">
+                        GRADUATION
+                    </div>
+
+
+                    <div class="frame-subtitle">
+                        CLASS OF 2026
+                    </div>
+
+
+                    <div class="frame-line"></div>
+
+
+                </div>
+
+
+                <!-- PHOTO -->
+
+                <div class="photo-frame">
+
+
+                    <img
+                        id="finalPhoto"
+                        alt="Graduation portrait"
+                    >
+
+
+                </div>
+
+
+                <!-- CAPTION -->
+
+                <div class="photo-caption">
+
+
+                    <div class="photo-caption-small">
+                        THE PHARMACIST
+                    </div>
+
+
+                    <div
+                        class="photo-caption-title"
+                        id="finalName"
+                    >
+                        YOUR NAME
+                    </div>
+
+
+                    <div class="photo-caption-line"></div>
+
+
+                    <div
+                        class="photo-caption-quote"
+                        id="finalQuote"
+                    >
+                        “The best is yet to come.”
+                    </div>
+
+
+                </div>
+
+
+                <div class="frame-footer">
+                    PHARMACY • OMDURMAN ISLAMIC UNIVERSITY
+                </div>
+
+
+            </div>
+
+
+        </div>
+
+
+        <!-- DOWNLOAD -->
+
+        <button
+            class="download-final"
+            id="downloadBtn"
+        >
+            DOWNLOAD MY CARD
+        </button>
+
+
+    </div>
+
+
+</div>
+
+
+<!-- =================================================
+     NEW MUSIC
+     
+     THIS FILE IS ALREADY CUT FROM 1:07
+================================================= -->
+
+<audio
+    id="music"
+    src="./Batch_graduation_from_1m07s.m4a"
+    preload="auto"
+    playsinline
+></audio>
+
+
+<script>
+
+/* =================================================
+   ELEMENTS
+================================================= */
+
+const imageInput =
+    document.getElementById(
+        "imageInput"
+    );
+
+
+const nameInput =
+    document.getElementById(
+        "nameInput"
+    );
+
+
+const quoteInput =
+    document.getElementById(
+        "quoteInput"
+    );
+
+
+const generateBtn =
+    document.getElementById(
+        "generateBtn"
+    );
+
+
+const downloadBtn =
+    document.getElementById(
+        "downloadBtn"
+    );
+
+
+const status =
+    document.getElementById(
+        "status"
+    );
+
+
+const uploadTitle =
+    document.getElementById(
+        "uploadTitle"
+    );
+
+
+const uploadSub =
+    document.getElementById(
+        "uploadSub"
+    );
+
+
+const finalPhoto =
+    document.getElementById(
+        "finalPhoto"
+    );
+
+
+const finalName =
+    document.getElementById(
+        "finalName"
+    );
+
+
+const finalQuote =
+    document.getElementById(
+        "finalQuote"
+    );
+
+
+const generationScreen =
+    document.getElementById(
+        "generationScreen"
+    );
+
+
+const progressNumber =
+    document.getElementById(
+        "progressNumber"
+    );
+
+
+const progressFill =
+    document.getElementById(
+        "progressFill"
+    );
+
+
+const progressStatus =
+    document.getElementById(
+        "progressStatus"
+    );
+
+
+const revealScreen =
+    document.getElementById(
+        "revealScreen"
+    );
+
+
+const finalCardScreen =
+    document.getElementById(
+        "finalCardScreen"
+    );
+
+
+const music =
+    document.getElementById(
+        "music"
+    );
+
+
+let selectedFile = null;
+
+
+/* =================================================
+   PHOTO UPLOAD
+
+   NO FACE DETECTION
+   NO CROP
+   NO ZOOM
+================================================= */
+
+imageInput.addEventListener(
+    "change",
+    function(event){
+
+        const file =
+            event.target.files[0];
+
+
+        if(!file)
+            return;
+
+
+        selectedFile =
+            file;
+
+
+        const url =
+            URL.createObjectURL(
+                file
+            );
+
+
+        finalPhoto.onload =
+            function(){
+
+                URL.revokeObjectURL(
+                    url
+                );
+
+            };
+
+
+        finalPhoto.src =
+            url;
+
+
+        uploadTitle.textContent =
+            "✓ PHOTO UPLOADED";
+
+
+        uploadSub.textContent =
+            "Your photo is ready.";
+
+
+        status.textContent =
+            "Photo uploaded. Now enter your full name.";
+
+    }
+);
+
+
+/* =================================================
+   NAME
+================================================= */
+
+nameInput.addEventListener(
+    "input",
+    function(){
+
+        this.value =
+            this.value.toUpperCase();
+
+
+        finalName.textContent =
+            this.value ||
+            "YOUR NAME";
+
+    }
+);
+
+
+/* =================================================
+   QUOTE
+================================================= */
+
+quoteInput.addEventListener(
+    "input",
+    function(){
+
+        finalQuote.textContent =
+            this.value.trim()
+            ?
+            "“" +
+            this.value.trim() +
+            "”"
+            :
+            "“The best is yet to come.”";
+
+    }
+);
+
+
+/* =================================================
+   START MUSIC
+
+   THE AUDIO FILE IS ALREADY CUT
+   FROM 1:07.
+
+   THEREFORE:
+   currentTime = 0
+================================================= */
+
+function startMusic(){
+
+    music.pause();
+
+    music.currentTime = 0;
+
+    music.volume = 0;
+
+
+    const playPromise =
+        music.play();
+
+
+    if(playPromise){
+
+        playPromise.catch(
+            function(error){
+
+                console.log(
+                    "Audio playback:",
+                    error
+                );
+
+            }
+        );
+
+    }
+
+}
+
+
+/* =================================================
+   FADE MUSIC IN
+
+   EXACTLY 6 SECONDS
+   SAME LENGTH AS LOADING
+================================================= */
+
+function fadeMusicIn(){
+
+    const start =
+        performance.now();
+
+
+    const duration =
+        6000;
+
+
+    function fade(now){
+
+        const progress =
+            Math.min(
+                (now - start) /
+                duration,
+                1
+            );
+
+
+        /*
+            Smooth ease-in-out curve
+        */
+
+        const eased =
+            progress *
+            progress *
+            (3 - 2 * progress);
+
+
+        music.volume =
+            Math.min(
+                eased,
+                1
+            );
+
+
+        if(progress < 1){
+
+            requestAnimationFrame(
+                fade
+            );
+
+        }
+        else{
+
+            music.volume = 1;
+
+        }
+
+    }
+
+
+    requestAnimationFrame(
+        fade
+    );
+
+}
+
+
+/* =================================================
+   LOADING
+
+   EXACTLY 6 SECONDS
+================================================= */
+
+function startLoading(){
+
+    const duration =
+        6000;
+
+
+    const start =
+        performance.now();
+
+
+    function update(now){
+
+        const progress =
+            Math.min(
+                (now - start) /
+                duration,
+                1
+            );
+
+
+        const percent =
+            Math.floor(
+                progress * 100
+            );
+
+
+        progressNumber.textContent =
+            percent + "%";
+
+
+        progressFill.style.width =
+            percent + "%";
+
+
+        if(percent < 20){
+
+            progressStatus.textContent =
+                "PREPARING YOUR GRADUATION MOMENT";
+
+        }
+
+        else if(percent < 40){
+
+            progressStatus.textContent =
+                "SETTING UP YOUR PORTRAIT";
+
+        }
+
+        else if(percent < 60){
+
+            progressStatus.textContent =
+                "ADDING A LITTLE BATCH 22 MAGIC";
+
+        }
+
+        else if(percent < 80){
+
+            progressStatus.textContent =
+                "MAKING IT YOURS";
+
+        }
+
+        else if(percent < 100){
+
+            progressStatus.textContent =
+                "ALMOST READY";
+
+        }
+
+        else{
+
+            progressStatus.textContent =
+                "YOUR GRADUATION MOMENT IS READY";
+
+        }
+
+
+        if(progress < 1){
+
+            requestAnimationFrame(
+                update
+            );
+
+        }
+
+        else{
+
+            finishGeneration();
+
+        }
+
+    }
+
+
+    requestAnimationFrame(
+        update
+    );
+
+}
+
+
+/* =================================================
+   GENERATE
+================================================= */
+
+generateBtn.addEventListener(
+    "click",
+    function(){
+
+        if(!selectedFile){
+
+            status.textContent =
+                "Please upload your photo first.";
+
+            return;
+
+        }
+
+
+        if(!nameInput.value.trim()){
+
+            status.textContent =
+                "Please write your full name.";
+
+            nameInput.focus();
+
+            return;
+
+        }
+
+
+        nameInput.value =
+            nameInput.value.toUpperCase();
+
+
+        finalName.textContent =
+            nameInput.value;
+
+
+        finalQuote.textContent =
+            quoteInput.value.trim()
+            ?
+            "“" +
+            quoteInput.value.trim() +
+            "”"
+            :
+            "“The best is yet to come.”";
+
+
+        /* =========================================
+           MUSIC STARTS HERE
+           
+           It starts very quietly.
+           Fade-in begins immediately.
+        ========================================= */
+
+        startMusic();
+
+        fadeMusicIn();
+
+
+        document.body.style.overflow =
+            "hidden";
+
+
+        generationScreen.classList.add(
+            "active"
+        );
+
+
+        progressNumber.textContent =
+            "0%";
+
+
+        progressFill.style.width =
+            "0%";
+
+
+        startLoading();
+
+    }
+);
+
+
+/* =================================================
+   FINISH GENERATION
+================================================= */
+
+function finishGeneration(){
+
+    /*
+        Fade out loading screen
+    */
+
+    generationScreen.style.opacity =
+        "0";
+
+
+    setTimeout(
+        function(){
+
+            generationScreen.classList.remove(
+                "active"
+            );
+
+
+            generationScreen.style.opacity =
+                "";
+
+
+            /*
+                Congratulations
+            */
+
+            revealScreen.classList.add(
+                "show"
+            );
+
+
+            /*
+                IMPORTANT:
+                DO NOT restart music here.
+
+                Music continues naturally.
+            */
+
+
+            setTimeout(
+                function(){
+
+                    revealScreen.classList.remove(
+                        "show"
+                    );
+
+
+                    setTimeout(
+                        function(){
+
+                            finalCardScreen.classList.add(
+                                "show"
+                            );
+
+                        },
+                        400
+                    );
+
+
+                },
+                1900
+            );
+
+
+        },
+        700
+    );
+
+}
+
+
+/* =================================================
+   DOWNLOAD CARD
+================================================= */
+
+downloadBtn.addEventListener(
+    "click",
+    function(){
+
+        if(!selectedFile)
+            return;
+
+
+        const output =
+            document.createElement(
+                "canvas"
+            );
+
+
+        const ctx =
+            output.getContext(
+                "2d"
+            );
+
+
+        /*
+            LONG PORTRAIT CARD
+        */
+
+        output.width =
+            1800;
+
+
+        output.height =
+            2400;
+
+
+        /* =========================================
+           BACKGROUND
+        ========================================= */
+
+        ctx.fillStyle =
+            "#020b15";
+
+
+        ctx.fillRect(
+            0,
+            0,
+            1800,
+            2400
+        );
+
+
+        ctx.fillStyle =
+            "#071a2b";
+
+
+        ctx.fillRect(
+            55,
+            55,
+            1690,
+            2290
+        );
+
+
+        /* =========================================
+           BORDERS
+        ========================================= */
+
+        ctx.strokeStyle =
+            "#ffffff";
+
+
+        ctx.lineWidth =
+            3;
+
+
+        ctx.strokeRect(
+            80,
+            80,
+            1640,
+            2240
+        );
+
+
+        ctx.strokeStyle =
+            "rgba(255,255,255,.4)";
+
+
+        ctx.lineWidth =
+            1;
+
+
+        ctx.strokeRect(
+            95,
+            95,
+            1610,
+            2210
+        );
+
+
+        /* =========================================
+           HEADER
+        ========================================= */
+
+        ctx.textAlign =
+            "center";
+
+
+        ctx.fillStyle =
+            "#ffffff";
+
+
+        ctx.font =
+            "bold 22px Arial";
+
+
+        ctx.fillText(
+            "BATCH 22",
+            900,
+            150
+        );
+
+
+        ctx.font =
+            "52px Georgia";
+
+
+        ctx.fillText(
+            "GRADUATION",
+            900,
+            215
+        );
+
+
+        ctx.fillStyle =
+            "rgba(255,255,255,.7)";
+
+
+        ctx.font =
+            "14px Arial";
+
+
+        ctx.fillText(
+            "CLASS OF 2026",
+            900,
+            250
+        );
+
+
+        /* =========================================
+           ORIGINAL PHOTO
+        ========================================= */
+
+        const img =
+            new Image();
+
+
+        img.onload =
+            function(){
+
+                /*
+                    NO CROP
+                    NO FACE DETECTION
+                    NO ZOOM
+                    NO DISTORTION
+                */
+
+                const maxWidth =
+                    1370;
+
+
+                const maxHeight =
+                    1600;
+
+
+                const ratio =
+                    Math.min(
+                        maxWidth /
+                        img.naturalWidth,
+
+                        maxHeight /
+                        img.naturalHeight,
+
+                        1
+                    );
+
+
+                const w =
+                    img.naturalWidth *
+                    ratio;
+
+
+                const h =
+                    img.naturalHeight *
+                    ratio;
+
+
+                const x =
+                    900 -
+                    w / 2;
+
+
+                const y =
+                    285 +
+                    (
+                        maxHeight -
+                        h
+                    ) / 2;
+
+
+                /* PHOTO BACKGROUND */
+
+                ctx.fillStyle =
+                    "#010811";
+
+
+                ctx.fillRect(
+                    210,
+                    280,
+                    1380,
+                    1600
+                );
+
+
+                /* PHOTO BORDER */
+
+                ctx.strokeStyle =
+                    "#ffffff";
+
+
+                ctx.lineWidth =
+                    10;
+
+
+                ctx.strokeRect(
+                    210,
+                    280,
+                    1380,
+                    1600
+                );
+
+
+                /* ORIGINAL PHOTO */
+
+                ctx.drawImage(
+                    img,
+                    x,
+                    y,
+                    w,
+                    h
+                );
+
+
+                /* =================================
+                   TEXT
+                ================================= */
+
+                ctx.fillStyle =
+                    "rgba(255,255,255,.7)";
+
+
+                ctx.font =
+                    "bold 19px Arial";
+
+
+                ctx.fillText(
+                    "THE PHARMACIST",
+                    900,
+                    1980
+                );
+
+
+                ctx.fillStyle =
+                    "#ffffff";
+
+
+                ctx.font =
+                    "50px Georgia";
+
+
+                ctx.fillText(
+                    nameInput.value,
+                    900,
+                    2050
+                );
+
+
+                ctx.fillStyle =
+                    "rgba(255,255,255,.7)";
+
+
+                ctx.font =
+                    "italic 23px Georgia";
+
+
+                const quote =
+                    quoteInput.value.trim()
+                    ||
+                    "The best is yet to come.";
+
+
+                /*
+                    Keep quote within card
+                    with simple shortening
+                    if necessary.
+                */
+
+                let displayQuote =
+                    "“" +
+                    quote +
+                    "”";
+
+
+                if(displayQuote.length > 90){
+
+                    displayQuote =
+                        displayQuote.substring(
+                            0,
+                            87
+                        ) +
+                        "...”";
+
+                }
+
+
+                ctx.fillText(
+                    displayQuote,
+                    900,
+                    2115
+                );
+
+
+                ctx.fillStyle =
+                    "rgba(255,255,255,.5)";
+
+
+                ctx.font =
+                    "bold 12px Arial";
+
+
+                ctx.fillText(
+                    "PHARMACY • OMDURMAN ISLAMIC UNIVERSITY",
+                    900,
+                    2200
+                );
+
+
+                /* =================================
+                   DOWNLOAD
+                ================================= */
+
+                const link =
+                    document.createElement(
+                        "a"
+                    );
+
+
+                link.download =
+                    "Batch-22-Graduation.png";
+
+
+                link.href =
+                    output.toDataURL(
+                        "image/png"
+                    );
+
+
+                link.click();
+
+
+                URL.revokeObjectURL(
+                    img.src
+                );
+
+            };
+
+
+        img.src =
+            URL.createObjectURL(
+                selectedFile
+            );
+
+    }
+);
+
+</script>
+
+</body>
+
+</html>
